@@ -158,4 +158,3 @@ Expected self-test summary: `cars=275 unreachable=0 levelsWithoutArt=30`. See [`
 - **Levels 46 to 75** have no original artwork (it was never inside the APK); they are drawn on a procedural background and labelled as such in game.
 - **Leaderboards** are local only. The original online servers are gone.
 - The builds are **not code-signed**, so SmartScreen may warn on first launch.
-- Not yet play-tested end to end by hand on a second PC; the automated harnesses cover all 75 levels, the menus and the HUD.
