@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>TrafficWonder</AssemblyName>
+    <RootNamespace>TrafficWonder</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>Traffic Wonder - PC Edition</Product>
+    <AssemblyTitle>Traffic Wonder - PC Edition</AssemblyTitle>
+    <Description>Native Windows port of Traffic Wonder 1.5.91</Description>
+    <Copyright>Port code: MIT licence. Game assets: (c) 2012 YoAmbulante.com</Copyright>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <DebugType>none</DebugType>
+    <NoWarn>$(NoWarn);CS0649</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="..\..\assets\levels\*.json" Link="data\levels\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\assets\quotes.json" Link="data\quotes.json" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\assets\art\*.jpg" Link="data\art\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\assets\art\*.png" Link="data\art\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\assets\art\top_art.json" Link="data\art\top_art.json" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\assets\art\top\*.png" Link="data\art\top\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\assets\art\sprites\**\*.png" Link="data\art\sprites\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\assets\fonts\*.ttf" Link="data\fonts\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\assets\sounds\*.mp3" Link="data\sounds\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

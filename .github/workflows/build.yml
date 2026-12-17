@@ -1,0 +1,68 @@
+name: Build & Release
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up .NET 8
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Work out the version
+        id: ver
+        shell: pwsh
+        run: |
+          $v = '1.0.0'
+          if ($env:GITHUB_REF -like 'refs/tags/v*') { $v = $env:GITHUB_REF.Substring('refs/tags/v'.Length) }
+          "version=$v" >> $env:GITHUB_OUTPUT
+
+      - name: Install Inno Setup 6
+        run: choco install innosetup --no-progress -y
+
+      - name: Build, self-test and package
+        shell: pwsh
+        run: ./build.ps1 -Package -Version '${{ steps.ver.outputs.version }}'
+
+      - name: Check the self-test result
+        shell: pwsh
+        run: |
+          $log = 'work/selftest_dist.txt'
+          if (-not (Test-Path $log)) { throw 'Self-test log was not written.' }
+          Get-Content $log -TotalCount 4
+          $text = Get-Content $log -Raw
+          if ($text -notmatch 'unreachable=0' -or $text -notmatch 'levelsWithoutArt=30') {
+            throw 'Self-test summary does not match the expected result.'
+          }
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: TrafficWonder-${{ steps.ver.outputs.version }}
+          path: |
+            dist/TrafficWonder-Setup-*.exe
+            dist/TrafficWonder-Portable-*.zip
+          if-no-files-found: error
+
+      - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: |
+            dist/TrafficWonder-Setup-*.exe
+            dist/TrafficWonder-Portable-*.zip

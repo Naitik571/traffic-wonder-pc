@@ -1,0 +1,595 @@
+{
+  "source": "1467_com.yoambulante.YoLevels_LevelXML_10.bin",
+  "name": "last training",
+  "maxFuel": 15000,
+  "minMedalScore": 600,
+  "coloredPath": true,
+  "cars": [
+    {
+      "type": 0,
+      "knot": 5,
+      "link": 4,
+      "pos": 0.44,
+      "loops": 0,
+      "path": []
+    },
+    {
+      "type": 46,
+      "knot": 18,
+      "link": 17,
+      "pos": 0.2,
+      "loops": 0,
+      "path": []
+    },
+    {
+      "type": 43,
+      "knot": 0,
+      "link": 1,
+      "pos": 0.21,
+      "loops": 0,
+      "path": []
+    },
+    {
+      "type": 44,
+      "knot": 24,
+      "link": 25,
+      "pos": 0.025,
+      "loops": 0,
+      "path": []
+    }
+  ],
+  "knots": [
+    {
+      "id": 0,
+      "type": 0,
+      "links": [
+        1
+      ],
+      "stops": [],
+      "x": 985,
+      "y": 547,
+      "isDestination": false
+    },
+    {
+      "id": 1,
+      "type": 0,
+      "links": [
+        0,
+        2
+      ],
+      "stops": [],
+      "x": 901,
+      "y": 547,
+      "isDestination": false
+    },
+    {
+      "id": 2,
+      "type": 0,
+      "links": [
+        1,
+        3,
+        4
+      ],
+      "stops": [],
+      "x": 817,
+      "y": 547,
+      "isDestination": false
+    },
+    {
+      "id": 3,
+      "type": 0,
+      "links": [
+        2,
+        6
+      ],
+      "stops": [],
+      "x": 817,
+      "y": 454.75,
+      "isDestination": false
+    },
+    {
+      "id": 4,
+      "type": 0,
+      "links": [
+        2,
+        5
+      ],
+      "stops": [],
+      "x": 733,
+      "y": 547,
+      "isDestination": false
+    },
+    {
+      "id": 5,
+      "type": 0,
+      "links": [
+        4
+      ],
+      "stops": [],
+      "x": 647,
+      "y": 547,
+      "isDestination": false
+    },
+    {
+      "id": 6,
+      "type": 0,
+      "links": [
+        3,
+        7,
+        16,
+        20
+      ],
+      "stops": [],
+      "x": 817,
+      "y": 376.25,
+      "isDestination": false
+    },
+    {
+      "id": 7,
+      "type": 0,
+      "links": [
+        6,
+        8
+      ],
+      "stops": [],
+      "x": 728,
+      "y": 376.5,
+      "isDestination": false
+    },
+    {
+      "id": 8,
+      "type": 0,
+      "links": [
+        7,
+        9
+      ],
+      "stops": [],
+      "x": 610,
+      "y": 376.75,
+      "isDestination": false
+    },
+    {
+      "id": 9,
+      "type": 0,
+      "links": [
+        8,
+        10
+      ],
+      "stops": [],
+      "x": 536,
+      "y": 425.6,
+      "isDestination": false
+    },
+    {
+      "id": 10,
+      "type": 0,
+      "links": [
+        9,
+        11
+      ],
+      "stops": [],
+      "x": 457,
+      "y": 477,
+      "isDestination": false
+    },
+    {
+      "id": 11,
+      "type": 0,
+      "links": [
+        10,
+        12
+      ],
+      "stops": [],
+      "x": 457,
+      "y": 577.75,
+      "isDestination": false
+    },
+    {
+      "id": 12,
+      "type": 0,
+      "links": [
+        11,
+        13
+      ],
+      "stops": [],
+      "x": 371,
+      "y": 625,
+      "isDestination": false
+    },
+    {
+      "id": 13,
+      "type": 0,
+      "links": [
+        12,
+        14,
+        19
+      ],
+      "stops": [],
+      "x": 250,
+      "y": 625,
+      "isDestination": false
+    },
+    {
+      "id": 14,
+      "type": 2,
+      "links": [
+        13
+      ],
+      "stops": [],
+      "x": 163.1,
+      "y": 625,
+      "isDestination": true
+    },
+    {
+      "id": 15,
+      "type": 8,
+      "links": [
+        19
+      ],
+      "stops": [],
+      "x": 130,
+      "y": 487,
+      "isDestination": true
+    },
+    {
+      "id": 16,
+      "type": 0,
+      "links": [
+        6,
+        17
+      ],
+      "stops": [],
+      "x": 893,
+      "y": 376,
+      "isDestination": false
+    },
+    {
+      "id": 17,
+      "type": 0,
+      "links": [
+        16,
+        18
+      ],
+      "stops": [],
+      "x": 959,
+      "y": 376,
+      "isDestination": false
+    },
+    {
+      "id": 18,
+      "type": 0,
+      "links": [
+        17
+      ],
+      "stops": [],
+      "x": 1046,
+      "y": 376,
+      "isDestination": false
+    },
+    {
+      "id": 19,
+      "type": 0,
+      "links": [
+        13,
+        15,
+        21
+      ],
+      "stops": [],
+      "x": 190,
+      "y": 551,
+      "isDestination": false
+    },
+    {
+      "id": 20,
+      "type": 0,
+      "links": [
+        6,
+        23
+      ],
+      "stops": [],
+      "x": 817,
+      "y": 294,
+      "isDestination": false
+    },
+    {
+      "id": 21,
+      "type": 0,
+      "links": [
+        19,
+        22
+      ],
+      "stops": [],
+      "x": 196,
+      "y": 468,
+      "isDestination": false
+    },
+    {
+      "id": 22,
+      "type": 6,
+      "links": [
+        21
+      ],
+      "stops": [],
+      "x": 294.75,
+      "y": 447.2,
+      "isDestination": true
+    },
+    {
+      "id": 23,
+      "type": 0,
+      "links": [
+        20,
+        26
+      ],
+      "stops": [],
+      "x": 743,
+      "y": 219,
+      "isDestination": false
+    },
+    {
+      "id": 24,
+      "type": 0,
+      "links": [
+        25
+      ],
+      "stops": [],
+      "x": 803,
+      "y": 137,
+      "isDestination": false
+    },
+    {
+      "id": 25,
+      "type": 0,
+      "links": [
+        24,
+        42
+      ],
+      "stops": [],
+      "x": 705.1,
+      "y": 137,
+      "isDestination": false
+    },
+    {
+      "id": 26,
+      "type": 0,
+      "links": [
+        23,
+        27,
+        40,
+        41
+      ],
+      "stops": [],
+      "x": 651,
+      "y": 219,
+      "isDestination": false
+    },
+    {
+      "id": 27,
+      "type": 0,
+      "links": [
+        26,
+        38
+      ],
+      "stops": [],
+      "x": 562,
+      "y": 219,
+      "isDestination": false
+    },
+    {
+      "id": 28,
+      "type": 0,
+      "links": [
+        29,
+        37
+      ],
+      "stops": [],
+      "x": 311,
+      "y": 219,
+      "isDestination": false
+    },
+    {
+      "id": 29,
+      "type": 0,
+      "links": [
+        28,
+        30
+      ],
+      "stops": [],
+      "x": 238,
+      "y": 259,
+      "isDestination": false
+    },
+    {
+      "id": 30,
+      "type": 5,
+      "links": [
+        29
+      ],
+      "stops": [],
+      "x": 189,
+      "y": 342,
+      "isDestination": true
+    },
+    {
+      "id": 31,
+      "type": 0,
+      "links": [
+        32,
+        42
+      ],
+      "stops": [],
+      "x": 521,
+      "y": 123,
+      "isDestination": false
+    },
+    {
+      "id": 32,
+      "type": 0,
+      "links": [
+        31,
+        36
+      ],
+      "stops": [],
+      "x": 448,
+      "y": 137,
+      "isDestination": false
+    },
+    {
+      "id": 33,
+      "type": 0,
+      "links": [
+        34,
+        35
+      ],
+      "stops": [],
+      "x": 447,
+      "y": 322,
+      "isDestination": false
+    },
+    {
+      "id": 34,
+      "type": 0,
+      "links": [
+        33,
+        39
+      ],
+      "stops": [],
+      "x": 521,
+      "y": 340,
+      "isDestination": false
+    },
+    {
+      "id": 35,
+      "type": 0,
+      "links": [
+        33,
+        37
+      ],
+      "stops": [],
+      "x": 408,
+      "y": 273,
+      "isDestination": false
+    },
+    {
+      "id": 36,
+      "type": 0,
+      "links": [
+        32,
+        37
+      ],
+      "stops": [],
+      "x": 408,
+      "y": 172,
+      "isDestination": false
+    },
+    {
+      "id": 37,
+      "type": 0,
+      "links": [
+        28,
+        35,
+        36,
+        38
+      ],
+      "stops": [],
+      "x": 393,
+      "y": 219,
+      "isDestination": false
+    },
+    {
+      "id": 38,
+      "type": 0,
+      "links": [
+        27,
+        37
+      ],
+      "stops": [],
+      "x": 478,
+      "y": 219,
+      "isDestination": false
+    },
+    {
+      "id": 39,
+      "type": 0,
+      "links": [
+        34,
+        40
+      ],
+      "stops": [],
+      "x": 601,
+      "y": 316,
+      "isDestination": false
+    },
+    {
+      "id": 40,
+      "type": 0,
+      "links": [
+        26,
+        39
+      ],
+      "stops": [],
+      "x": 635,
+      "y": 270,
+      "isDestination": false
+    },
+    {
+      "id": 41,
+      "type": 0,
+      "links": [
+        26,
+        42
+      ],
+      "stops": [],
+      "x": 635,
+      "y": 175,
+      "isDestination": false
+    },
+    {
+      "id": 42,
+      "type": 0,
+      "links": [
+        25,
+        31,
+        41
+      ],
+      "stops": [],
+      "x": 601,
+      "y": 137,
+      "isDestination": false
+    }
+  ],
+  "trafficLights": [],
+  "destinations": [
+    {
+      "knot": 30,
+      "movie": "purple0",
+      "rotation": null,
+      "skipAdd": false
+    },
+    {
+      "knot": 22,
+      "movie": "sea0",
+      "rotation": null,
+      "skipAdd": false
+    },
+    {
+      "knot": 15,
+      "movie": "green0",
+      "rotation": null,
+      "skipAdd": false
+    },
+    {
+      "knot": 14,
+      "movie": "yellow0",
+      "rotation": null,
+      "skipAdd": false
+    }
+  ],
+  "bounds": {
+    "minX": 130,
+    "maxX": 1046,
+    "minY": 123,
+    "maxY": 625
+  },
+  "index": 10
+}

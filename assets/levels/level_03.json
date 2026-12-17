@@ -1,0 +1,253 @@
+{
+  "source": "1451_com.yoambulante.YoLevels_LevelXML_3.bin",
+  "name": "First Crash",
+  "maxFuel": 1300,
+  "minMedalScore": 90,
+  "coloredPath": true,
+  "cars": [
+    {
+      "type": 0,
+      "knot": 0,
+      "link": 1,
+      "pos": 0.15,
+      "loops": 0,
+      "path": []
+    },
+    {
+      "type": 1,
+      "knot": 12,
+      "link": 11,
+      "pos": 0.35,
+      "loops": 0,
+      "path": []
+    }
+  ],
+  "knots": [
+    {
+      "id": 0,
+      "type": 0,
+      "links": [
+        1
+      ],
+      "stops": [],
+      "x": 317.3,
+      "y": 318.2,
+      "isDestination": false
+    },
+    {
+      "id": 1,
+      "type": 0,
+      "links": [
+        0,
+        2
+      ],
+      "stops": [],
+      "x": 382.2,
+      "y": 296,
+      "isDestination": false
+    },
+    {
+      "id": 2,
+      "type": 0,
+      "links": [
+        1,
+        8,
+        14
+      ],
+      "stops": [],
+      "x": 442.3,
+      "y": 299,
+      "isDestination": false
+    },
+    {
+      "id": 3,
+      "type": 0,
+      "links": [
+        4,
+        13,
+        16
+      ],
+      "stops": [],
+      "x": 587,
+      "y": 453,
+      "isDestination": false
+    },
+    {
+      "id": 4,
+      "type": 0,
+      "links": [
+        3,
+        5,
+        9
+      ],
+      "stops": [],
+      "x": 622.95,
+      "y": 484.85,
+      "isDestination": false
+    },
+    {
+      "id": 5,
+      "type": 0,
+      "links": [
+        4,
+        6
+      ],
+      "stops": [],
+      "x": 669.8,
+      "y": 457,
+      "isDestination": false
+    },
+    {
+      "id": 6,
+      "type": 0,
+      "links": [
+        5,
+        7
+      ],
+      "stops": [],
+      "x": 725.2,
+      "y": 416,
+      "isDestination": false
+    },
+    {
+      "id": 7,
+      "type": 2,
+      "links": [
+        6
+      ],
+      "stops": [],
+      "x": 781,
+      "y": 349.85,
+      "isDestination": true
+    },
+    {
+      "id": 8,
+      "type": 0,
+      "links": [
+        2,
+        11
+      ],
+      "stops": [],
+      "x": 430,
+      "y": 244.25,
+      "isDestination": false
+    },
+    {
+      "id": 9,
+      "type": 0,
+      "links": [
+        4,
+        10
+      ],
+      "stops": [],
+      "x": 631,
+      "y": 549.4,
+      "isDestination": false
+    },
+    {
+      "id": 10,
+      "type": 3,
+      "links": [
+        9
+      ],
+      "stops": [],
+      "x": 619,
+      "y": 628,
+      "isDestination": true
+    },
+    {
+      "id": 11,
+      "type": 0,
+      "links": [
+        8,
+        12
+      ],
+      "stops": [],
+      "x": 437.5,
+      "y": 189.7,
+      "isDestination": false
+    },
+    {
+      "id": 12,
+      "type": 0,
+      "links": [
+        11
+      ],
+      "stops": [],
+      "x": 471.55,
+      "y": 124.25,
+      "isDestination": false
+    },
+    {
+      "id": 13,
+      "type": 0,
+      "links": [
+        3,
+        14
+      ],
+      "stops": [],
+      "x": 526,
+      "y": 404,
+      "isDestination": false
+    },
+    {
+      "id": 14,
+      "type": 0,
+      "links": [
+        2,
+        13,
+        15
+      ],
+      "stops": [],
+      "x": 477,
+      "y": 349,
+      "isDestination": false
+    },
+    {
+      "id": 15,
+      "type": 0,
+      "links": [
+        14,
+        16
+      ],
+      "stops": [],
+      "x": 541,
+      "y": 347,
+      "isDestination": false
+    },
+    {
+      "id": 16,
+      "type": 0,
+      "links": [
+        3,
+        15
+      ],
+      "stops": [],
+      "x": 612,
+      "y": 393,
+      "isDestination": false
+    }
+  ],
+  "trafficLights": [],
+  "destinations": [
+    {
+      "knot": 7,
+      "movie": "yellow0",
+      "rotation": null,
+      "skipAdd": false
+    },
+    {
+      "knot": 10,
+      "movie": "blue0",
+      "rotation": null,
+      "skipAdd": false
+    }
+  ],
+  "bounds": {
+    "minX": 317.3,
+    "maxX": 781,
+    "minY": 124.25,
+    "maxY": 628
+  },
+  "index": 3
+}

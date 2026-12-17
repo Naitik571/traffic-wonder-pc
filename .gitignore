@@ -1,0 +1,29 @@
+# Build output
+/dist/
+/work/
+/app/TrafficWonder/bin/
+/app/TrafficWonder/obj/
+/app/TrafficWonder/publish/
+*.pdb
+
+# .NET / Visual Studio
+.vs/
+*.user
+*.suo
+*.userprefs
+project.lock.json
+artifacts/
+
+# Local saves and logs (never commit a player's progress)
+save/
+save.json
+crash.log
+*.log
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+.idea/
+.vscode/

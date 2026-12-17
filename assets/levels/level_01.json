@@ -1,0 +1,167 @@
+{
+  "source": "1453_com.yoambulante.YoLevels_LevelXML_1.bin",
+  "name": "Tutorial 2 - Junctions and Speed",
+  "maxFuel": 1000,
+  "minMedalScore": 140,
+  "coloredPath": false,
+  "cars": [
+    {
+      "type": 0,
+      "knot": 0,
+      "link": 1,
+      "pos": 0.15,
+      "loops": 100,
+      "path": []
+    }
+  ],
+  "knots": [
+    {
+      "id": 0,
+      "type": 0,
+      "links": [
+        1
+      ],
+      "stops": [],
+      "x": 196.85,
+      "y": 250.15,
+      "isDestination": false
+    },
+    {
+      "id": 1,
+      "type": 0,
+      "links": [
+        0,
+        2
+      ],
+      "stops": [],
+      "x": 308,
+      "y": 252,
+      "isDestination": false
+    },
+    {
+      "id": 2,
+      "type": 0,
+      "links": [
+        1,
+        3
+      ],
+      "stops": [],
+      "x": 388.45,
+      "y": 250.95,
+      "isDestination": false
+    },
+    {
+      "id": 3,
+      "type": 0,
+      "links": [
+        2,
+        4
+      ],
+      "stops": [],
+      "x": 467.15,
+      "y": 274,
+      "isDestination": false
+    },
+    {
+      "id": 4,
+      "type": 1,
+      "links": [
+        3,
+        5
+      ],
+      "stops": [
+        5
+      ],
+      "x": 562.4,
+      "y": 264.25,
+      "isDestination": false
+    },
+    {
+      "id": 5,
+      "type": 0,
+      "links": [
+        4,
+        6
+      ],
+      "stops": [],
+      "x": 662.05,
+      "y": 272.5,
+      "isDestination": false
+    },
+    {
+      "id": 6,
+      "type": 0,
+      "links": [
+        5,
+        7
+      ],
+      "stops": [],
+      "x": 655,
+      "y": 370.25,
+      "isDestination": false
+    },
+    {
+      "id": 7,
+      "type": 0,
+      "links": [
+        6,
+        10
+      ],
+      "stops": [],
+      "x": 619,
+      "y": 442.45,
+      "isDestination": false
+    },
+    {
+      "id": 8,
+      "type": 2,
+      "links": [
+        9
+      ],
+      "stops": [],
+      "x": 778.35,
+      "y": 595.55,
+      "isDestination": true
+    },
+    {
+      "id": 9,
+      "type": 0,
+      "links": [
+        8,
+        10
+      ],
+      "stops": [],
+      "x": 707,
+      "y": 557,
+      "isDestination": false
+    },
+    {
+      "id": 10,
+      "type": 0,
+      "links": [
+        7,
+        9
+      ],
+      "stops": [],
+      "x": 663,
+      "y": 529,
+      "isDestination": false
+    }
+  ],
+  "trafficLights": [],
+  "destinations": [
+    {
+      "knot": 8,
+      "movie": "yellow0",
+      "rotation": null,
+      "skipAdd": false
+    }
+  ],
+  "bounds": {
+    "minX": 196.85,
+    "maxX": 778.35,
+    "minY": 250.15,
+    "maxY": 595.55
+  },
+  "index": 1
+}
