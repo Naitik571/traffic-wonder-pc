@@ -38,6 +38,40 @@ jobs:
         shell: pwsh
         run: ./build.ps1 -Package -Version '${{ steps.ver.outputs.version }}'
 
+      - name: Check required runtime files
+        shell: pwsh
+        run: |
+          # The game loads these by exact name/path at runtime; a renamed or missing asset
+          # here means a broken build (e.g. the missing main-menu background in v1.0.0).
+          $root = 'dist/TrafficWonder'
+          $required = @(
+            "$root/TrafficWonder.exe",
+            "$root/data/art/mainmenu_bg.jpg",
+            "$root/data/art/menu_panel.png",
+            "$root/data/art/menu_social.png",
+            "$root/data/art/menu_exit.png",
+            "$root/data/art/top_art.json",
+            "$root/data/levels/index.json",
+            "$root/data/levels/mainmenu.json",
+            "$root/data/levels/level_74.json",
+            "$root/data/quotes.json",
+            "$root/data/fonts/7_Franklin Gothic Heavy.ttf"
+          )
+          $missing = $required | Where-Object { -not (Test-Path -LiteralPath $_) }
+          $expected = [ordered]@{
+            'data/art/Level*_BG*.jpg'   = 45
+            'data/art/top/top*.png'     = 45
+            'data/art/sprites/**/*.png' = 89
+            'data/levels/level_*.json'  = 75
+            'data/sounds/*_snd_*.mp3'   = 79
+          }
+          foreach ($pattern in $expected.Keys) {
+            $n = @(Get-ChildItem -Path (Join-Path $root $pattern) -File).Count
+            if ($n -ne $expected[$pattern]) { $missing += "$pattern (found $n, expected $($expected[$pattern]))" }
+          }
+          if ($missing) { throw "Runtime files missing or renamed: $($missing -join '; ')" }
+          Write-Host 'All runtime files present.'
+
       - name: Check the self-test result
         shell: pwsh
         run: |

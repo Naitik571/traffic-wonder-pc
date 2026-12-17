@@ -16,7 +16,7 @@ param(
     [switch]$SingleFile,
     [switch]$NoVerify,
     [switch]$Package,
-    [string]$Version = '1.0.0'
+    [string]$Version = '1.0.1'
 )
 
 $ErrorActionPreference = 'Stop'

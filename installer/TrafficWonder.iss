@@ -1,7 +1,7 @@
 ; Traffic Wonder - PC Edition :: Inno Setup 6 installer script
 ;
 ; Build (from the repo root, after build.ps1 has published dist\TrafficWonder):
-;   iscc /DMyAppVersion=1.0.0 installer\TrafficWonder.iss
+;   iscc /DMyAppVersion=1.0.1 installer\TrafficWonder.iss
 ; or simply:
 ;   build.cmd -Installer
 ;
@@ -11,7 +11,7 @@
 ; %APPDATA%\TrafficWonder\save.json and is left untouched by uninstall.
 
 #ifndef MyAppVersion
-  #define MyAppVersion "1.0.0"
+  #define MyAppVersion "1.0.1"
 #endif
 
 #define MyAppName "Traffic Wonder"

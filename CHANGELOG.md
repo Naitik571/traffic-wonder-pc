@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-17 (v1.0.1) — Fix: main menu background missing
+
+- **Fixed:** the main menu showed a plain dark background instead of the original animated
+  city artwork. The background file had been copied into the build as
+  `951_MainMenuBGClass_MainMenuBGClass.jpg`, while the game loads `data\art\mainmenu_bg.jpg`;
+  the asset is now named `assets\art\mainmenu_bg.jpg` so it lands under the name the game expects.
+- **CI:** the workflow now checks that the essential runtime files (menu background, level
+  index, quotes, fonts, sounds, sprites, top overlays) exist in the published output before
+  packaging, so a renamed or missing asset fails the build instead of shipping.
+- Version bumped to 1.0.1 (exe metadata, installer and portable zip defaults).
+
 ## 2026-12-17 (release) — Repository clean-up, installer and v1.0.0
 
 The working folder was turned into a proper public GitHub repository; nothing about how the

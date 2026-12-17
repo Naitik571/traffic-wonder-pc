@@ -80,7 +80,7 @@ The full reconstructed rule book, with every constant and a per-level appendix, 
 ```powershell
 # from the repository root
 .\build.ps1                # self-contained build -> dist\TrafficWonder\TrafficWonder.exe, then runs the self-test
-.\build.ps1 -Package       # also builds dist\TrafficWonder-Setup-1.0.0.exe and dist\TrafficWonder-Portable-1.0.0.zip
+.\build.ps1 -Package       # also builds dist\TrafficWonder-Setup-<version>.exe and dist\TrafficWonder-Portable-<version>.zip
 .\build.ps1 -Fast          # quick framework-dependent dev build
 .\build.ps1 -SingleFile    # one-file exe -> dist\TrafficWonder-single
 ```
