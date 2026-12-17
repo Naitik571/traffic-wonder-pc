@@ -57,19 +57,24 @@ jobs:
             "$root/data/quotes.json",
             "$root/data/fonts/7_Franklin Gothic Heavy.ttf"
           )
-          $missing = $required | Where-Object { -not (Test-Path -LiteralPath $_) }
-          $expected = [ordered]@{
-            'data/art/Level*_BG*.jpg'   = 45
-            'data/art/top/top*.png'     = 45
-            'data/art/sprites/**/*.png' = 89
-            'data/levels/level_*.json'  = 75
-            'data/sounds/*_snd_*.mp3'   = 79
+          $missing = @($required | Where-Object { -not (Test-Path -LiteralPath $_) })
+
+          function Count-Files([string]$dir, [string]$filter, [switch]$Recurse) {
+            if (-not (Test-Path -LiteralPath $dir)) { return 0 }
+            if ($Recurse) { return @(Get-ChildItem -LiteralPath $dir -Filter $filter -File -Recurse).Count }
+            return @(Get-ChildItem -LiteralPath $dir -Filter $filter -File).Count
           }
-          foreach ($pattern in $expected.Keys) {
-            $n = @(Get-ChildItem -Path (Join-Path $root $pattern) -File).Count
-            if ($n -ne $expected[$pattern]) { $missing += "$pattern (found $n, expected $($expected[$pattern]))" }
+          $checks = @(
+            @{ Label = 'data/art/*Level*_BG*.jpg';  Got = (Count-Files "$root/data/art" '*Level*_BG*.jpg');          Want = 45 },
+            @{ Label = 'data/art/top/top*.png';     Got = (Count-Files "$root/data/art/top" 'top*.png');               Want = 45 },
+            @{ Label = 'data/art/sprites/**/*.png'; Got = (Count-Files "$root/data/art/sprites" '*.png' -Recurse);     Want = 89 },
+            @{ Label = 'data/levels/level_*.json';  Got = (Count-Files "$root/data/levels" 'level_*.json');            Want = 75 },
+            @{ Label = 'data/sounds/*_snd_*.mp3';   Got = (Count-Files "$root/data/sounds" '*_snd_*.mp3');             Want = 79 }
+          )
+          foreach ($c in $checks) {
+            if ($c.Got -ne $c.Want) { $missing += "$($c.Label) (found $($c.Got), expected $($c.Want))" }
           }
-          if ($missing) { throw "Runtime files missing or renamed: $($missing -join '; ')" }
+          if ($missing.Count -gt 0) { throw "Runtime files missing or renamed: $($missing -join '; ')" }
           Write-Host 'All runtime files present.'
 
       - name: Check the self-test result
